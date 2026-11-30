@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hold Macro</string>
+    <string name="accessibility_description">Allows Hold Macro to perform repeated screen taps while you hold its floating control.</string>
+</resources>
